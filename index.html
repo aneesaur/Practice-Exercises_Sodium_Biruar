@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Exercises</title>
+</head>
+<body onload="welcome()">
+    
+    <p id="p_1" onmouseover="colorFirstAndThird()">This paragraph is basic.</p>
+    <p id="p_2" ondblclick="doubleClickAlert()">This paragraph is basic.</p>
+    <p id="p_3">This paragraph is basic.</p>
+    <p id="p_4" onmousedown="uniqueFunction()">This paragraph is basic.</p>
+
+    <script>
+        
+        function welcome() {
+            alert("Welcome! Interact with the first, second, and fourth paragraphs: Enter mouse, double-click, and press.")
+        }
+
+        function colorFirstAndThird() {
+            document.getElementById("p_1").style.backgroundColor = "pink";
+            document.getElementById("p_3").style.backgroundColor = "orange";
+            document.getElementById("p_1").innerHTML = "This paragraph has a pink background color.";
+            document.getElementById("p_3").innerHTML = "This paragraph has an orange background color.";
+        }
+
+        function doubleClickAlert() {
+            alert("You double-clicked the second paragraph!");
+        }
+
+        function uniqueFunction() {
+            document.getElementById("p_4").innerHTML = "You pressed on this paragraph!"
+        }
+
+    </script>
+
+</body>
+</html>
